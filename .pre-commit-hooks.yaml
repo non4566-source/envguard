@@ -1,0 +1,7 @@
+- id: envguard-check
+  name: envguard (.env validation)
+  description: Validate .env against .env.example schema rules.
+  entry: envguard check
+  language: python
+  pass_filenames: false
+  always_run: true
